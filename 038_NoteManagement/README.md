@@ -22,6 +22,7 @@
     - Lí do dùng `string.IsNullOrWhiteSpace(Note)` thay cho `Note !=`: chặn chuỗi rỗng lẫn chuỗi toàn dấu cách 
 
 | Cách kiểm tra | Bắt được "" | Bắt được " " | Bắt được null | 
+|---------------|-------------|--------------|---------------|
 | `Note !=` | Có | Không | Crash (NullReference) | 
 | `string.IsNullOrEmpty` | Có | Không | Có | 
 | `string.IsNullOrWhiteSpace(Note)` | Có | Không | Có | 
