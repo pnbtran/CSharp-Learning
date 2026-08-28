@@ -96,3 +96,15 @@ Bảng tổng hợp phương thức:
     - `Substring()`: lấy đoạn con theo yêu cầu
 
     - Immutable: chuỗi bất biến - thao tác sinh chuỗi con (mọi thao tác đều trả về chuỗi mới nên cần gán lại, cần dùng `StringSplitOptions.RemoveEmptyEntries` để bỏ qua kí tự hoa-thường và `StringBuilder` khi cần sửa chuỗi nhiều lần)
+
+
+
+               VÙNG BIÊN    VÙNG GIỮA        VÙNG BIÊN
+               2000 mm        4000 mm        2000 mm
+
+             │<--400-->|<------3200------>|<--400-->│
+             │         │                  │         │
+             │         │                  │         │
+             ●         ●  ●  ●  ●  ●  ●  ●          ●
+             ↑         ↑                  ↑         ↑
+         thép biên   thép giữa       thép giữa   thép biên
