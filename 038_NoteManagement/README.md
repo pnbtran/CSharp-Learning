@@ -110,8 +110,7 @@
 | № | Lỗi | Toai đã làm gì? | Nguyên nhân | 
 |---|-----|-----------------|-------------|
 | 1 | `ListNoteExtend` chưa tồn tại | Dùng `foreach (NoteExtend note in ListNoteExtend)` | Đã tạo `NoteExtend` nhưng quên tạo `List<NoteExtend>` tương ứng | 
-| 2 | `RenoveAt()` | Viết `ListNote.RenoveAt(STT - 1)` | 
-Gõ nhầm tên method `RemoveAt()` |
+| 2 | `RenoveAt()` | Viết `ListNote.RenoveAt(STT - 1)` | Gõ nhầm tên method `RemoveAt()` |
 
 
 - Lí do cần thêm `ListNote.Clear();` vào `static void DownloadDataFile()`? Tại sao cần `Clear()`???? 
